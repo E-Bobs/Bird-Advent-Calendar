@@ -1,0 +1,530 @@
+[
+  {
+    "day": 1,
+    "id": "black-capped-chickadee",
+    "name": "Black-capped Chickadee",
+    "image": "birds/black-capped-chickadee.png",
+    "audio": "audio/black-capped-chickadee.mp3",
+    "audioSource": "https://commons.wikimedia.org/wiki/File:Black-capped_Chickadee_201947598.wav",
+    "audioLicense": "CC0 1.0",
+    "audioVerified": true,
+    "hint": "I wear a black cap.",
+    "facts": [
+      "They hide seeds for later.",
+      "Their alarm calls can vary with danger.",
+      "They can lower their body temperature at night."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 2,
+    "id": "american-robin",
+    "name": "American Robin",
+    "image": "birds/american-robin.png",
+    "audio": "audio/american-robin.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-americanrobin.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I have an orange breast.",
+    "facts": [
+      "They hunt worms on lawns.",
+      "They also eat berries.",
+      "Their eggs are famously blue."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 3,
+    "id": "black-billed-magpie",
+    "name": "Black-billed Magpie",
+    "image": "birds/black-billed-magpie.png",
+    "audio": "audio/black-billed-magpie.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-blackbilledmagpie.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I have a very long tail.",
+    "facts": [
+      "Their feathers shimmer blue and green.",
+      "They build large domed nests.",
+      "They are members of the crow family."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "rare or occasional"
+    }
+  },
+  {
+    "day": 4,
+    "id": "red-breasted-nuthatch",
+    "name": "Red-breasted Nuthatch",
+    "image": "birds/red-breasted-nuthatch.png",
+    "audio": "audio/red-breasted-nuthatch.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-redbreastednuthatch.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I can walk headfirst down a tree.",
+    "facts": [
+      "They climb down trunks.",
+      "They eat insects and seeds.",
+      "They sometimes use resin around nest entrances."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 5,
+    "id": "blue-jay",
+    "name": "Blue Jay",
+    "image": "birds/blue-jay.png",
+    "audio": "audio/blue-jay.mp3",
+    "audioSource": "https://commons.wikimedia.org/wiki/File:Blue_Jay.ogg",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I have a blue crest.",
+    "facts": [
+      "They can mimic hawk calls.",
+      "They cache acorns.",
+      "Their blue color comes from feather structure."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "rare or occasional",
+      "UT": "rare or occasional",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 6,
+    "id": "dark-eyed-junco",
+    "name": "Dark-eyed Junco",
+    "image": "birds/dark-eyed-junco.png",
+    "audio": "audio/dark-eyed-junco.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-darkeyedjunco.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I flash white outer tail feathers.",
+    "facts": [
+      "They often feed on the ground.",
+      "Many migrate south in winter.",
+      "Their plumage varies by region."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 7,
+    "id": "northern-flicker",
+    "name": "Northern Flicker",
+    "image": "birds/northern-flicker.png",
+    "audio": "audio/northern-flicker.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-northernflicker.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I am a woodpecker that often feeds on the ground.",
+    "facts": [
+      "They eat many ants.",
+      "They excavate nest cavities.",
+      "Western birds often have reddish wing shafts."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 8,
+    "id": "mallard",
+    "name": "Mallard",
+    "image": "birds/mallard.png",
+    "audio": "audio/mallard.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-mallard.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "The male has a green head.",
+    "facts": [
+      "They dabble for food.",
+      "Females have the familiar loud quack.",
+      "Many domestic ducks descend from mallards."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 9,
+    "id": "stellers-jay",
+    "name": "Steller’s Jay",
+    "image": "birds/stellers-jay.png",
+    "audio": "audio/stellers-jay.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-stellersjay.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I have a dark crest and blue body.",
+    "facts": [
+      "They live in western forests.",
+      "They can mimic other sounds.",
+      "They cache food."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "not normally present"
+    }
+  },
+  {
+    "day": 10,
+    "id": "american-goldfinch",
+    "name": "American Goldfinch",
+    "image": "birds/american-goldfinch.png",
+    "audio": "audio/american-goldfinch.mp3",
+    "audioSource": "https://commons.wikimedia.org/wiki/File:Goldfinch.ogg",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "In summer the male is bright yellow.",
+    "facts": [
+      "They mainly eat seeds.",
+      "They nest relatively late in summer.",
+      "Males become duller in winter."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "rare or occasional",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 11,
+    "id": "common-raven",
+    "name": "Common Raven",
+    "image": "birds/common-raven.png",
+    "audio": "audio/common-raven.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-commonraven.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I make a deep croaking sound.",
+    "facts": [
+      "They can solve problems.",
+      "They perform aerial acrobatics.",
+      "They have wedge-shaped tails in flight."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 12,
+    "id": "belted-kingfisher",
+    "name": "Belted Kingfisher",
+    "image": "birds/belted-kingfisher.png",
+    "audio": "audio/belted-kingfisher.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-beltedkingfisher.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I dive into water for fish.",
+    "facts": [
+      "They nest in burrows in banks.",
+      "Their calls sound like rattles.",
+      "Females have an extra rusty breast band."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 13,
+    "id": "mountain-bluebird",
+    "name": "Mountain Bluebird",
+    "image": "birds/mountain-bluebird.png",
+    "audio": "audio/mountain-bluebird.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-mountainbluebird.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "The male is sky blue.",
+    "facts": [
+      "They hunt insects in open country.",
+      "They use nest boxes.",
+      "They sometimes hover while hunting."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "rare or occasional",
+      "UT": "regular or seasonal",
+      "ME": "rare or occasional"
+    }
+  },
+  {
+    "day": 14,
+    "id": "downy-woodpecker",
+    "name": "Downy Woodpecker",
+    "image": "birds/downy-woodpecker.png",
+    "audio": "audio/downy-woodpecker.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-downywoodpecker.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I am a small black-and-white woodpecker.",
+    "facts": [
+      "Males have a red patch on the head.",
+      "They drum to communicate.",
+      "They visit suet feeders."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 15,
+    "id": "american-crow",
+    "name": "American Crow",
+    "image": "birds/american-crow.png",
+    "audio": "audio/american-crow.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-americancrow.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I make a familiar caw.",
+    "facts": [
+      "They recognize individual human faces.",
+      "They live in family groups.",
+      "They eat a wide variety of foods."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 16,
+    "id": "red-crossbill",
+    "name": "Red Crossbill",
+    "image": "birds/red-crossbill.png",
+    "audio": "audio/red-crossbill.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-redcrossbill.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "My bill tips cross.",
+    "facts": [
+      "Their bills pry seeds from cones.",
+      "They can breed when cone crops are abundant.",
+      "Different groups have different calls."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 17,
+    "id": "western-tanager",
+    "name": "Western Tanager",
+    "image": "birds/western-tanager.png",
+    "audio": "audio/western-tanager.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-westerntanager.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "The breeding male has a red head and yellow body.",
+    "facts": [
+      "They migrate long distances.",
+      "They eat insects and fruit.",
+      "They often forage high in trees."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "rare or occasional",
+      "UT": "regular or seasonal",
+      "ME": "rare or occasional"
+    }
+  },
+  {
+    "day": 18,
+    "id": "red-winged-blackbird",
+    "name": "Red-winged Blackbird",
+    "image": "birds/red-winged-blackbird.png",
+    "audio": "audio/red-winged-blackbird.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-redwingedblackbird.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "The male has red shoulder patches.",
+    "facts": [
+      "They often nest in marshes.",
+      "Males defend territories loudly.",
+      "They form large flocks outside breeding season."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "rare or occasional",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 19,
+    "id": "broad-tailed-hummingbird",
+    "name": "Broad-tailed Hummingbird",
+    "image": "birds/broad-tailed-hummingbird.png",
+    "audio": "audio/broad-tailed-hummingbird.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-broadtailedhummingbird.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I can hover in midair.",
+    "facts": [
+      "Males produce a wing trill.",
+      "They feed on nectar and insects.",
+      "They can enter torpor to save energy."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "not normally present",
+      "UT": "regular or seasonal",
+      "ME": "not normally present"
+    }
+  },
+  {
+    "day": 20,
+    "id": "wild-turkey",
+    "name": "Wild Turkey",
+    "image": "birds/wild-turkey.png",
+    "audio": "audio/wild-turkey.mp3",
+    "audioSource": "https://www.nps.gov/romo/learn/photosmultimedia/sounds-wildturkey.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "I gobble.",
+    "facts": [
+      "They can fly.",
+      "They often roost in trees.",
+      "Males fan their tails during displays."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "not normally present",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 21,
+    "id": "common-loon",
+    "name": "Common Loon",
+    "image": "birds/common-loon.png",
+    "audio": "audio/common-loon.mp3",
+    "audioSource": "https://commons.wikimedia.org/wiki/File:Loons.ogg",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "My haunting call carries across lakes.",
+    "facts": [
+      "They dive for fish.",
+      "Their legs sit far back on their bodies.",
+      "They have striking summer plumage."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 22,
+    "id": "great-horned-owl",
+    "name": "Great Horned Owl",
+    "image": "birds/great-horned-owl.png",
+    "audio": "audio/great-horned-owl.mp3",
+    "audioSource": "https://freesound.org/people/craigsmith/sounds/479588/",
+    "audioLicense": "CC0 1.0",
+    "audioVerified": true,
+    "hint": "I have ear-like feather tufts.",
+    "facts": [
+      "Their tufts are not ears.",
+      "They have powerful talons.",
+      "They often nest early in the year."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 23,
+    "id": "bald-eagle",
+    "name": "Bald Eagle",
+    "image": "birds/bald-eagle.png",
+    "audio": "audio/bald-eagle.mp3",
+    "audioSource": "https://www.nps.gov/subjects/sound/sounds-bald-eagle.htm",
+    "audioLicense": "Public domain",
+    "audioVerified": true,
+    "hint": "Adults have white heads and tails.",
+    "facts": [
+      "They often eat fish.",
+      "Young birds lack the adult white head.",
+      "They build huge nests."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "regular or seasonal",
+      "ME": "regular or seasonal"
+    }
+  },
+  {
+    "day": 24,
+    "id": "snowy-owl",
+    "name": "Snowy Owl",
+    "image": "birds/snowy-owl.png",
+    "audio": "audio/snowy-owl.mp3",
+    "audioSource": "https://xeno-canto.org/219348",
+    "audioLicense": "CC BY-NC-SA 4.0",
+    "audioVerified": true,
+    "hint": "I have white feathers and yellow eyes.",
+    "facts": [
+      "They breed in Arctic tundra.",
+      "They often hunt in daylight.",
+      "They eat lemmings and other prey."
+    ],
+    "range": {
+      "MT": "regular or seasonal",
+      "AK": "regular or seasonal",
+      "UT": "rare or occasional",
+      "ME": "regular or seasonal"
+    }
+  }
+]
