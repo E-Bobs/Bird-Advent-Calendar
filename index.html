@@ -44,7 +44,17 @@ a { color: #334966; text-underline-offset: .2em; }
   box-shadow: 0 1px 3px #3d261c55, inset 0 1px 0 #fff9da;
 }
 .marker span { opacity: 0; pointer-events: none; }
-.marker:focus-visible span { opacity: 1; }
+.marker:focus-visible span, .marker.is-selected span { opacity: 1; }
+@media (hover: none) {
+  #panel-day {
+    display: inline-block;
+    padding: .24em .65em;
+    border-radius: 999px;
+    background: #f2d48d;
+    color: #39220e;
+    font-weight: 700;
+  }
+}
 @media (hover: hover) { .marker:hover span { opacity: 1; } }
 .marker[aria-disabled="true"] { cursor: default; }
 .marker[aria-disabled="true"] svg { filter: saturate(.93) brightness(.96) drop-shadow(0 1px 1px #542f2650); }
@@ -408,7 +418,11 @@ function initializeCalendar() {
   for (const bird of birds) {
     const marker = markers[bird.day - 1]
     renderMarker(marker, bird)
-    marker.addEventListener('click', () => {
+    marker.addEventListener('click', event => {
+      if (event.pointerType === 'touch' || matchMedia('(hover: none)').matches) {
+        scene.querySelector('.is-selected')?.classList.remove('is-selected')
+        marker.classList.add('is-selected')
+      }
       if (!unlocked(bird.day)) return
       activeMarker = marker
       showBird(bird, marker)
@@ -424,6 +438,11 @@ function initializeCalendar() {
     }
     updateStatus()
   }
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.marker, #panel')) {
+      scene.querySelector('.is-selected')?.classList.remove('is-selected')
+    }
+  })
   document.addEventListener('visibilitychange', refreshDates)
   setInterval(refreshDates, 30000)
 }
